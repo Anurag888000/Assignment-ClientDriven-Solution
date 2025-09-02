@@ -1,0 +1,6 @@
+.env
+firebase.json
+# Sensitive Files
+# Ignore the Firebase service account key file
+*-service-account.json
+firebase.json
