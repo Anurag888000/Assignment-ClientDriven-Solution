@@ -1,0 +1,249 @@
+/* === Root Variables === */
+:root {
+  --primary-color: #6a5af9; /* A modern, vibrant purple */
+  --primary-hover-color: #5548c7;
+  --danger-color: #e53e3e;
+  --danger-hover-color: #c53030;
+  --background-color: #f7f8fc;
+  --surface-color: #ffffff;
+  --text-primary-color: #1a202c;
+  --text-secondary-color: #718096;
+  --border-color: #e2e8f0;
+  --border-radius: 8px;
+  --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* === General Body & App Layout === */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-primary-color);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.App {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+}
+
+/* === Authentication Container === */
+.auth-container {
+  max-width: 380px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background-color: var(--surface-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  border: 1px solid var(--border-color);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.75rem;
+  color: var(--text-primary-color);
+}
+
+/* === Universal Form Elements === */
+.input-field {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  box-sizing: border-box;
+  background-color: #fdfdff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(106, 90, 249, 0.2);
+}
+
+.submit-button {
+  padding: 14px 16px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submit-button:hover {
+  background-color: var(--primary-hover-color);
+}
+
+.error-message {
+  color: var(--danger-color);
+  background-color: rgba(229, 62, 62, 0.1);
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.toggle-auth {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary-color);
+}
+
+.toggle-auth span {
+  color: var(--primary-color);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* === Dashboard === */
+.dashboard {
+  background-color: var(--surface-color);
+  padding: 2.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  border: 1px solid var(--border-color);
+  text-align: left;
+}
+
+.dashboard-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  gap: 1rem;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.user-info {
+  text-align: right;
+}
+
+.user-info p {
+  margin: 0 0 0.25rem;
+  color: var(--text-secondary-color);
+}
+
+.user-info strong {
+  color: var(--text-primary-color);
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.logout-button {
+  margin-top: 0.5rem;
+  padding: 8px 14px;
+  background-color: transparent;
+  color: var(--text-secondary-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.logout-button:hover {
+  background-color: var(--danger-color);
+  color: white;
+  border-color: var(--danger-color);
+}
+
+/* Task Creation Form */
+.task-form {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.task-form .input-field {
+  flex-grow: 1; /* Input takes up available space */
+}
+
+/* Task List */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  margin-bottom: 1rem;
+  transition: background-color 0.2s, box-shadow 0.2s;
+  background-color: #fff;
+}
+
+.task-item:hover {
+  background-color: #fcfcff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.delete-button {
+  padding: 6px 12px;
+  background-color: var(--danger-color);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.delete-button:hover {
+  background-color: var(--danger-hover-color);
+}
+
+.no-tasks {
+  color: var(--text-secondary-color);
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 1rem;
+  padding: 2rem;
+  background-color: #fafbfe;
+  border-radius: var(--border-radius);
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    margin: 4rem auto;
+    width: 50px;
+    height: 50px;
+    border: 5px solid var(--border-color);
+    border-top: 5px solid var(--primary-color);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
